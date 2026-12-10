@@ -9,7 +9,7 @@
 [![Java](https://img.shields.io/badge/Java-17-blue)](https://adoptium.net/)
 [![Maven](https://img.shields.io/badge/Maven-3.9.6-red)](https://maven.apache.org/)
 
-[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/task-manager)
+[Portfólio de ScxttZarek](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/task-manager)
 
 </div>
 
@@ -47,4 +47,4 @@ MIT
 
 ---
 
-<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">ScxttZarek</a></div>
