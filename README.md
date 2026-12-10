@@ -41,6 +41,12 @@ Tarefa concluída: a1b2c3d4
 > exit
 ```
 
+## 💾 Dados e backup
+
+O arquivo `tasks.json` fica no diretório atual de execução. Para preservar suas tarefas, faça uma cópia dele antes de reinstalar, trocar de pasta ou editar os dados manualmente. Não envie esse arquivo ao GitHub se ele contiver informações pessoais.
+
+Se for exibido um erro de leitura do JSON, interrompa o programa com Ctrl+C sem adicionar, remover ou concluir tarefas e restaure uma cópia válida antes de continuar. O comando `exit` também grava os dados, então evite usá-lo após um erro de carregamento.
+
 ## 📄 Licença
 
 MIT
